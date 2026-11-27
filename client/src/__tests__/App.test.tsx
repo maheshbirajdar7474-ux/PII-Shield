@@ -79,7 +79,7 @@ describe('PII Shield Integrated Application UI', () => {
     const user = userEvent.setup();
     render(<App />);
 
-    await user.click(screen.getByRole('button', { name: /Prompt log/i }));
+    await user.click(screen.getAllByRole('button', { name: /Prompt log/i })[0]);
     expect(screen.getByText(/Prompt Log & Isolated Policy Advisor/i)).toBeInTheDocument();
 
     await user.type(screen.getByLabelText(/Iteration Stage/i), 'Verhoeff Tuning');

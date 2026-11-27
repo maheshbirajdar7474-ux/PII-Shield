@@ -166,39 +166,81 @@ a {
   font-size: 0.88rem;
 }
 
-.hero {
-  min-height: 88svh;
-  display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  align-items: center;
-  gap: 2rem;
-  padding: 3rem 5vw;
+.topbar {
   max-width: 1300px;
   margin: auto;
+  padding: 1.25rem 5vw 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
 }
 
 .brand-mark {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  margin: 0 0 1rem;
-  font: 700 1.25rem/1 var(--display);
-  letter-spacing: -0.02em;
+  gap: 0.65rem;
+  font: 800 1.6rem/1 var(--display);
+  letter-spacing: -0.03em;
+  text-decoration: none;
   color: var(--ink);
 }
 
+.brand-mark .brand-name {
+  background: linear-gradient(110deg, var(--ink) 15%, var(--aqua) 65%, var(--sun) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
 .brand-mark .brand-dot {
-  width: 10px;
-  height: 10px;
+  width: 12px;
+  height: 12px;
   border-radius: 50%;
   background: linear-gradient(135deg, var(--aqua), var(--sun));
-  box-shadow: 0 0 14px var(--aqua);
+  box-shadow: 0 0 16px var(--aqua);
 }
 
 .brand-mark .brand-sub {
-  font: 400 0.85rem/1 var(--body);
+  font: 400 0.9rem/1 var(--body);
   color: var(--mute);
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
+}
+
+.topbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-size: 0.95rem;
+  color: var(--mute);
+}
+
+.topbar-links a,
+.topbar-links button {
+  background: transparent;
+  border: 0;
+  color: var(--mute);
+  font: 500 0.95rem var(--body);
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.topbar-links a:hover,
+.topbar-links button:hover {
+  color: var(--aqua);
+}
+
+.hero {
+  min-height: 82svh;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 5vw 3rem;
+  max-width: 1300px;
+  margin: auto;
 }
 
 .badge {

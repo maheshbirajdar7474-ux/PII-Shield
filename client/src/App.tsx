@@ -103,6 +103,23 @@ export function App() {
         <i className="blob c" />
       </div>
 
+      <nav className="topbar" aria-label="Site navigation">
+        <a className="brand-mark" href="#top">
+          <span className="brand-dot" aria-hidden="true" />
+          <span className="brand-name">CipherVeil</span>
+          <span className="brand-sub">· Privacy Studio</span>
+        </a>
+        <div className="topbar-links">
+          <a href="#tool">Sanitizer</a>
+          <button
+            type="button"
+            onClick={() => setShowPromptLog((prev) => !prev)}
+          >
+            Prompt Log ({promptLogs.length})
+          </button>
+        </div>
+      </nav>
+
       <ShieldHero backendConnected={Boolean(backendHealth)} />
 
       <ShieldSanitizer

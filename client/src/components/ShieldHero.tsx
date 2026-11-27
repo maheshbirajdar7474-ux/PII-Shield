@@ -69,11 +69,6 @@ export function ShieldHero({ backendConnected }: ShieldHeroProps) {
   return (
     <header className="hero" ref={heroRef}>
       <div>
-        <div className="brand-mark">
-          <span className="brand-dot" aria-hidden="true" />
-          <span>CipherVeil</span>
-          <span className="brand-sub">· Zero-Egress Privacy Studio</span>
-        </div>
         <p className="badge">
           🔒 100% on-device · zero raw PII egress
           {backendConnected ? ' · metadata API ready' : ''}
