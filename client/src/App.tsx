@@ -156,7 +156,7 @@ export function App() {
       )}
 
       <footer>
-        Runs locally · Zero raw PII network egress ·{' '}
+        <strong>CipherVeil</strong> · Runs locally · Zero raw PII network egress ·{' '}
         <button
           type="button"
           className="footer-link"

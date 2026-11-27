@@ -13,9 +13,10 @@ describe('PII Shield Integrated Application UI', () => {
     );
   });
 
-  it('renders preserved shield hero, 3D cube faces, and zero-egress badge', () => {
+  it('renders CipherVeil brand, preserved shield hero, 3D cube faces, and zero-egress badge', () => {
     render(<App />);
 
+    expect(screen.getAllByText(/CipherVeil/i).length).toBeGreaterThanOrEqual(2);
     expect(screen.getByText(/100% on-device · zero raw PII egress/i)).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Your data never leaves this tab\./i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Sanitize' })).toBeInTheDocument();

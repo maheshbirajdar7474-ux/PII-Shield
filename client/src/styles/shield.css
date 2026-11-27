@@ -177,6 +177,30 @@ a {
   margin: auto;
 }
 
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1rem;
+  font: 700 1.25rem/1 var(--display);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.brand-mark .brand-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--aqua), var(--sun));
+  box-shadow: 0 0 14px var(--aqua);
+}
+
+.brand-mark .brand-sub {
+  font: 400 0.85rem/1 var(--body);
+  color: var(--mute);
+  letter-spacing: 0.02em;
+}
+
 .badge {
   display: inline-block;
   margin: 0 0 1rem;

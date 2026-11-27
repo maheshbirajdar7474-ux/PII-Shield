@@ -69,6 +69,11 @@ export function ShieldHero({ backendConnected }: ShieldHeroProps) {
   return (
     <header className="hero" ref={heroRef}>
       <div>
+        <div className="brand-mark">
+          <span className="brand-dot" aria-hidden="true" />
+          <span>CipherVeil</span>
+          <span className="brand-sub">· Zero-Egress Privacy Studio</span>
+        </div>
         <p className="badge">
           🔒 100% on-device · zero raw PII egress
           {backendConnected ? ' · metadata API ready' : ''}
@@ -93,7 +98,7 @@ export function ShieldHero({ backendConnected }: ShieldHeroProps) {
           ))}
         </h1>
         <p className="lead">
-          Paste text or drop a .txt/.csv. PII Shield finds emails, phones, IPs, PAN, Aadhaar and
+          Paste text or drop a .txt/.csv. CipherVeil finds emails, phones, IPs, PAN, Aadhaar and
           cards, then masks them instantly.
         </p>
         <a className="btn" href="#tool">
