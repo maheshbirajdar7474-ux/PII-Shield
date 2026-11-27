@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+client/dist/
+server/dist/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Testing & caches
+coverage/
+.vite/
+.eslintcache
+
+# OS & editor files
+.DS_Store
+Thumbs.db
